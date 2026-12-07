@@ -104,7 +104,7 @@ img {
 }
 
 .hero-text {
-  max-width: 1060px;
+  max-width: 960px;
   width: 100%;
   margin: 0 auto;
   color: var(--white);
@@ -136,7 +136,7 @@ img {
 
 /* ---------- Sections ---------- */
 .section {
-  max-width: 1060px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 64px 28px 0;
 }
@@ -223,10 +223,16 @@ img {
 }
 
 .tableau-frame {
+  /* The dashboard is a fixed 1000px wide, a little wider than the text column,
+     so this box is centered and allowed to stick out evenly on both sides. */
+  width: 1002px;
+  max-width: calc(100vw - 56px);
+  margin-left: 50%;
+  transform: translateX(-50%);
   background-color: #ffffff;
   border: 1px solid #d8cfbd;
   border-radius: 4px;
-  overflow-x: auto;       /* the dashboard is a fixed 1000px wide, so narrow screens scroll sideways */
+  overflow-x: auto;       /* narrow screens scroll sideways */
 }
 
 .tableau-frame iframe {
