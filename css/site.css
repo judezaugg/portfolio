@@ -30,19 +30,28 @@ h1, h2, h3, .navbar-brand {
   color: #f0c9a8;
 }
 
+/* Keep pages from stretching too wide on large screens */
+.container {
+  max-width: 1100px;
+}
+
 /* Home page */
 .hero {
   background-color: var(--paper);
 }
 
 .hero h1 {
-  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
   line-height: 1.1;
 }
 
+/* The photo is sized from the window height so the whole home page fits on one screen. */
 .hero-photo {
+  display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  max-width: 420px;
+  height: min(62vh, 520px);
+  margin: 0 auto;
   object-fit: cover;
   object-position: center 30%;
   border-radius: 6px;
