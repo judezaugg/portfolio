@@ -104,7 +104,7 @@ img {
 }
 
 .hero-text {
-  max-width: 960px;
+  max-width: 1060px;
   width: 100%;
   margin: 0 auto;
   color: var(--white);
@@ -136,7 +136,7 @@ img {
 
 /* ---------- Sections ---------- */
 .section {
-  max-width: 960px;
+  max-width: 1060px;
   margin: 0 auto;
   padding: 64px 28px 0;
 }
