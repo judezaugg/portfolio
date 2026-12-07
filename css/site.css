@@ -1,0 +1,117 @@
+/* site.css — custom styles layered on top of Bootstrap for the professional pages */
+
+:root {
+  --paper: #f4efe6;
+  --pine: #2f4a3f;
+  --clay: #b5532f;
+  --bs-body-font-family: "Work Sans", Helvetica, Arial, sans-serif;
+  --bs-body-color: #1d2a2f;
+  --bs-link-color-rgb: 181, 83, 47;
+  --bs-link-hover-color-rgb: 47, 74, 63;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.navbar {
+  background-color: var(--pine);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #fffdf8;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #f0c9a8;
+}
+
+/* Home page */
+.hero {
+  background-color: var(--paper);
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.1;
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 6px;
+}
+
+.btn-clay {
+  background-color: var(--clay);
+  border-color: var(--clay);
+  color: #fffdf8;
+  font-weight: 600;
+}
+
+.btn-clay:hover {
+  background-color: var(--pine);
+  border-color: var(--pine);
+  color: #fffdf8;
+}
+
+.btn-outline-pine {
+  border-color: var(--pine);
+  color: var(--pine);
+  font-weight: 600;
+}
+
+.btn-outline-pine:hover {
+  background-color: var(--pine);
+  color: #fffdf8;
+}
+
+/* Résumé */
+.resume {
+  max-width: 820px;
+}
+
+.resume-section {
+  border-top: 2px solid var(--pine);
+  padding-top: 1rem;
+  margin-top: 2.5rem;
+}
+
+.resume-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.resume-item {
+  margin-bottom: 1.5rem;
+}
+
+.resume-item h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.1rem;
+}
+
+.resume-meta {
+  color: #4d5b5f;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.resume-item li {
+  margin-bottom: 0.25rem;
+}
+
+footer {
+  background-color: var(--pine);
+  color: #fffdf8;
+}
+
+footer a {
+  color: #f0c9a8;
+}
